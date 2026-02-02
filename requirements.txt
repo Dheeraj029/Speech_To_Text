@@ -1,0 +1,7 @@
+streamlit
+azure-cognitiveservices-speech
+openai
+python-dotenv
+pandas
+pydub
+tenacity
